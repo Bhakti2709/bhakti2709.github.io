@@ -1,0 +1,26 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    background-color: #060913;
+    color: #f1f5f9;
+    font-family: "Inter", system-ui, sans-serif;
+  }
+}
+
+.lab-grid-bg {
+  background-image:
+    radial-gradient(circle at 18% 12%, rgba(34, 211, 238, 0.12), transparent 38%),
+    radial-gradient(circle at 82% 18%, rgba(129, 140, 248, 0.12), transparent 36%),
+    linear-gradient(to right, rgba(30, 41, 59, 0.28) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(30, 41, 59, 0.28) 1px, transparent 1px);
+  background-size: 100% 100%, 100% 100%, 36px 36px, 36px 36px;
+}
+
+.glass-card {
+  background: linear-gradient(160deg, rgba(16, 24, 46, 0.88), rgba(10, 15, 30, 0.92));
+  border: 1px solid rgba(51, 65, 85, 0.55);
+  box-shadow: 0 20px 50px -24px rgba(0, 0, 0, 0.7);
+}

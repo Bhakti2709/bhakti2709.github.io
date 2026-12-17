@@ -156,8 +156,8 @@ export const PROJECTS: ProjectItem[] = [
       "Modeled normalized relational schemas covering student eligibility, company drives, interviews, and faculty sign-offs.",
       "Implemented structured status workflows, audit log trails, and role-scoped portal views.",
     ],
-    stack: ["Java", "SQL", "Relational Schema", "RBAC", "MVC Architecture"],
-    github: "https://github.com/Bhakti2709/Internship-Management-for-University",
+    stack: ["Spring Boot", "Java 17", "React", "MySQL", "GitHub Actions CI", "RBAC"],
+    github: "https://github.com/Bhakti2709/cims-internship-portal",
   },
   {
     slug: "margadarshak-ai",
@@ -176,6 +176,7 @@ export const PROJECTS: ProjectItem[] = [
     ],
     stack: ["PWA", "Web Speech API", "JavaScript", "HTML5/CSS3", "Multilingual UX"],
     github: "https://github.com/Bhakti2709/margadarshak-ai",
+    liveUrl: "https://bhakti2709.github.io/margadarshak-ai/",
   },
 ];
 
@@ -252,7 +253,7 @@ export const AWARDS: AwardItem[] = [
 ];
 
 export const CERTIFICATIONS = [
-  { name: "Programming, Data Structures & Algorithms using Python (Elite)", issuer: "NPTEL · IIT Madras" },
+  { name: "The Joy of Computing using Python (Elite)", issuer: "NPTEL · IIT Madras" },
   { name: "Artificial Intelligence for Management (Elite)", issuer: "NPTEL · IIT Madras" },
   { name: "Learning Analytics Tools", issuer: "IIT Bombay" },
   { name: "Exploratory Data Analysis Level 2", issuer: "Accenture" },
